@@ -1,0 +1,4 @@
+Effect,Chi2,df,p,FullFormula,ReducedFormula
+Time (Months_c),126.79411389132247,4,1.887443758070702e-26,Weight_g ~ Months_c + C(Sex) + Months_c:C(Sex) + C(Genotype) + Months_c:C(Genotype) + C(Group) + Months_c:C(Group),Weight_g ~ C(Sex) + C(Genotype) + C(Group)
+Time×Genotype,3.7792628473744116,2,0.15112750058933894,Weight_g ~ Months_c + C(Sex) + Months_c:C(Sex) + C(Genotype) + Months_c:C(Genotype) + C(Group) + Months_c:C(Group),Weight_g ~ Months_c + C(Sex) + Months_c:C(Sex) + C(Genotype) + C(Group) + Months_c:C(Group)
+Time×Sex,0.3371401308338591,1,0.5614846625883264,Weight_g ~ Months_c + C(Sex) + Months_c:C(Sex) + C(Genotype) + Months_c:C(Genotype) + C(Group) + Months_c:C(Group),Weight_g ~ Months_c + C(Sex) + C(Genotype) + Months_c:C(Genotype) + C(Group) + Months_c:C(Group)

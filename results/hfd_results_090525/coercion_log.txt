@@ -1,0 +1,7 @@
+Non-numeric -> NaN counts per weight column (after cleaning):
+AnimalWeight_060125: 0
+AnimalWeight_Start: 0
+AnimalWeight_070225: 0
+AnimalWeight_071125: 0
+AnimalWeight_081925: 0
+AnimalWeight_090525: 0

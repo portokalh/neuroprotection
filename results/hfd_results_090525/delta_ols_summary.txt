@@ -1,0 +1,31 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                Delta_g   R-squared:                       0.437
+Model:                            OLS   Adj. R-squared:                  0.319
+Method:                 Least Squares   F-statistic:                     3.720
+Date:                Fri, 05 Sep 2025   Prob (F-statistic):             0.0124
+Time:                        15:33:09   Log-Likelihood:                -80.163
+No. Observations:                  30   AIC:                             172.3
+Df Residuals:                      24   BIC:                             180.7
+Df Model:                           5                                         
+Covariance Type:            nonrobust                                         
+=======================================================================================================
+                                          coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------------------------------
+Intercept                              13.5000      1.957      6.897      0.000       9.460      17.540
+C(Genotype)[T.APOE33HN]                -0.7500      2.397     -0.313      0.757      -5.698       4.198
+C(Genotype)[T.APOE44HN]                 8.1000      2.626      3.085      0.005       2.680      13.520
+C(Sex)[T.M]                             4.1667      2.527      1.649      0.112      -1.049       9.382
+C(Genotype)[T.APOE33HN]:C(Sex)[T.M]    -0.6667      3.483     -0.191      0.850      -7.855       6.522
+C(Genotype)[T.APOE44HN]:C(Sex)[T.M]    -8.7667      3.816     -2.298      0.031     -16.641      -0.892
+==============================================================================
+Omnibus:                        4.340   Durbin-Watson:                   1.809
+Prob(Omnibus):                  0.114   Jarque-Bera (JB):                3.712
+Skew:                           0.149   Prob(JB):                        0.156
+Kurtosis:                       4.697   Cond. No.                         9.91
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+Formula used: Delta_g ~ C(Genotype) * C(Sex)

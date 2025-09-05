@@ -1,0 +1,30 @@
+MixedLM failed with error:
+Singular matrix
+
+Formula attempted: Weight_g ~ Months_c + C(Sex) + Months_c:C(Sex) + C(Genotype) + Months_c:C(Genotype) + C(Group) + Months_c:C(Group)
+
+=== LRT 'ANOVA' on MixedLM (robust ML fits) ===
+Time (Months_c): chi2=126.794, df=4, p=0.000000
+Time×Genotype: chi2=3.779, df=2, p=0.151128
+Time×Sex: chi2=0.337, df=1, p=0.561485
+(Time test drops Months and all interactions containing it; models refit with ML.)
+
+
+=== Δ-weight OLS + Type II ANOVA ===
+Formula: Delta_g ~ C(Genotype) * C(Sex)
+                        sum_sq    df         F    PR(>F)    eta_sq  partial_eta_sq
+C(Genotype)         169.885562   2.0  5.543010  0.010494  0.260690        0.315967
+C(Sex)               16.518858   1.0  1.077951  0.309504  0.025348        0.042984
+C(Genotype):C(Sex)   97.489476   2.0  3.180877  0.059513  0.149598        0.209532
+Residual            367.783333  24.0       NaN       NaN       NaN             NaN
+(Effect sizes: eta_sq = SS_effect/SS_total; partial_eta_sq = SS_effect/(SS_effect+SS_error))
+
+
+=== Δ-weight OLS + Type III ANOVA (Sum contrasts) ===
+Formula: Delta_g ~ C(Genotype, Sum) * C(Sex, Sum)
+                                   sum_sq    df           F        PR(>F)    eta_sq  partial_eta_sq
+Intercept                     7362.154298   1.0  480.423356  2.218499e-17  0.927100        0.952421
+C(Genotype, Sum)               106.529092   2.0    3.475821  4.724224e-02  0.013415        0.224597
+C(Sex, Sum)                      7.097694   1.0    0.463166  5.026615e-01  0.000894        0.018933
+C(Genotype, Sum):C(Sex, Sum)    97.489476   2.0    3.180877  5.951308e-02  0.012277        0.209532
+Residual                       367.783333  24.0         NaN           NaN       NaN             NaN

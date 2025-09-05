@@ -1,0 +1,8 @@
+  Multiple Comparison of Means - Tukey HSD, FWER=0.05  
+=======================================================
+ group1   group2  meandiff p-adj   lower  upper  reject
+-------------------------------------------------------
+APOE22HN APOE33HN  -1.4167 0.6266 -5.5318 2.6984  False
+APOE22HN APOE44HN  -0.6667 0.9141 -5.1745 3.8412  False
+APOE33HN APOE44HN     0.75 0.9073 -4.1191 5.6191  False
+-------------------------------------------------------
